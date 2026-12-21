@@ -1,0 +1,11 @@
+# Tbib — médecin à domicile (Tunis)
+
+> Un médecin généraliste vient vous examiner chez vous, sans attendre au cabinet, et vous indique la pharmacie de garde la plus proche. Demande en 3 étapes (nom et téléphone, motif et moment, adresse) ; un médecin proche vous rappelle pour confirmer sa visite. Pour commencer : Tunis, Ariana, Ben Arous, Manouba. Urgence vitale : 190 (SAMU).
+
+Site publié par Clicvia (https://clicvia.com/). Adresse : https://tbib.clicvia.com/ . Langues : français, arabe (https://tbib.clicvia.com/ar/).
+
+## Pages
+- [Accueil (français)](https://tbib.clicvia.com/) : demander un médecin à domicile, questions fréquentes.
+- [الصفحة الرئيسية (عربي)](https://tbib.clicvia.com/ar/) : طلب طبيب في المنزل.
+- [Conditions](https://tbib.clicvia.com/conditions/) : conditions d'utilisation.
+- [Confidentialité](https://tbib.clicvia.com/confidentialite/) : données personnelles.
