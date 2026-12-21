@@ -81,11 +81,11 @@
       </fieldset>
 
       <fieldset class="etape" id="e2"><legend><span class="num">2</span> Motif et moment</legend>
-        <div class="ds-champ"><label for="motif">Motif de la visite</label><select class="ds-entree" id="motif" data-requis data-libelle="Motif"><option value="">— choisir —</option><option value="fievre">Fièvre, grippe, toux</option><option value="douleur">Douleur (ventre, dos, tête)</option><option value="age">Personne âgée ou alitée</option><option value="enfant">Enfant malade</option><option value="suivi">Tension, diabète : contrôle</option><option value="ordo">Renouvellement d'ordonnance</option><option value="certif">Certificat médical</option><option value="autre">Autre</option></select></div>
+        <div class="ds-champ"><label for="motif">Motif de la visite</label><select class="ds-entree" id="motif" name="motif" data-requis data-libelle="Motif"><option value="">— choisir —</option><option value="fievre">Fièvre, grippe, toux</option><option value="douleur">Douleur (ventre, dos, tête)</option><option value="age">Personne âgée ou alitée</option><option value="enfant">Enfant malade</option><option value="suivi">Tension, diabète : contrôle</option><option value="ordo">Renouvellement d'ordonnance</option><option value="certif">Certificat médical</option><option value="autre">Autre</option></select></div>
         <div class="ligne-choix" data-requis data-libelle="Pour qui"><span class="etiq">Pour qui</span><div class="choix"><label for="q1"><input type="radio" id="q1" name="qui" value="adulte"><span>Adulte</span></label><label for="q2"><input type="radio" id="q2" name="qui" value="enfant"><span>Enfant</span></label><label for="q3"><input type="radio" id="q3" name="qui" value="age"><span>Âgé</span></label></div></div>
         <div class="deux">
           <div class="ds-champ"><label for="jour">Jour</label><input class="ds-entree" type="date" id="jour" data-requis data-libelle="Jour"></div>
-          <div class="ds-champ"><label for="moment">Moment</label><select class="ds-entree" id="moment" data-libelle="Moment"><option>Dès que possible</option><option>Matinée (8h-12h)</option><option>Après-midi (12h-18h)</option><option>Soirée (18h-22h)</option></select></div>
+          <div class="ds-champ"><label for="moment">Moment</label><select class="ds-entree" id="moment" name="moment" data-libelle="Moment"><option>Dès que possible</option><option>Matinée (8h-12h)</option><option>Après-midi (12h-18h)</option><option>Soirée (18h-22h)</option></select></div>
         </div>
         <div class="ds-champ"><label for="precis">En quelques mots (facultatif)</label><input class="ds-entree" id="precis" data-libelle="Précision" maxlength="200" placeholder="Depuis quand, température…"></div>
       </fieldset>

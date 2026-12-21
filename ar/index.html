@@ -79,11 +79,11 @@
       </fieldset>
 
       <fieldset class="etape" id="e2"><legend><span class="num">2</span> السبب والوقت</legend>
-        <div class="ds-champ"><label for="motif">سبب الزيارة</label><select class="ds-entree" id="motif" data-requis data-libelle="السبب"><option value="">— اختر —</option><option value="fievre">حمى، زكام، سعال</option><option value="douleur">ألم (البطن، الظهر، الرأس)</option><option value="age">شخص مسن أو طريح الفراش</option><option value="enfant">طفل مريض</option><option value="suivi">مراقبة الضغط أو السكري</option><option value="ordo">تجديد وصفة طبية</option><option value="certif">شهادة طبية</option><option value="autre">سبب آخر</option></select></div>
+        <div class="ds-champ"><label for="motif">سبب الزيارة</label><select class="ds-entree" id="motif" name="motif" data-requis data-libelle="السبب"><option value="">— اختر —</option><option value="fievre">حمى، زكام، سعال</option><option value="douleur">ألم (البطن، الظهر، الرأس)</option><option value="age">شخص مسن أو طريح الفراش</option><option value="enfant">طفل مريض</option><option value="suivi">مراقبة الضغط أو السكري</option><option value="ordo">تجديد وصفة طبية</option><option value="certif">شهادة طبية</option><option value="autre">سبب آخر</option></select></div>
         <div class="ligne-choix" data-requis data-libelle="لمن"><span class="etiq">لمن</span><div class="choix"><label for="q1"><input type="radio" id="q1" name="qui" value="adulte"><span>بالغ</span></label><label for="q2"><input type="radio" id="q2" name="qui" value="enfant"><span>طفل</span></label><label for="q3"><input type="radio" id="q3" name="qui" value="age"><span>مسن</span></label></div></div>
         <div class="deux">
           <div class="ds-champ"><label for="jour">اليوم</label><input class="ds-entree" type="date" id="jour" data-requis data-libelle="اليوم"></div>
-          <div class="ds-champ"><label for="moment">الوقت</label><select class="ds-entree" id="moment" data-libelle="الوقت"><option>في أقرب وقت</option><option>صباحا (8-12)</option><option>بعد الظهر (12-18)</option><option>مساء (18-22)</option></select></div>
+          <div class="ds-champ"><label for="moment">الوقت</label><select class="ds-entree" id="moment" name="moment" data-libelle="الوقت"><option>في أقرب وقت</option><option>صباحا (8-12)</option><option>بعد الظهر (12-18)</option><option>مساء (18-22)</option></select></div>
         </div>
         <div class="ds-champ"><label for="precis">ببضع كلمات (اختياري)</label><input class="ds-entree" id="precis" data-libelle="تفاصيل" maxlength="200" placeholder="منذ متى، الحرارة…"></div>
       </fieldset>
