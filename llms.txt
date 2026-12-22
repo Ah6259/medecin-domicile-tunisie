@@ -9,3 +9,17 @@ Site publié par Clicvia (https://clicvia.com/). Adresse : https://tbib.clicvia.
 - [الصفحة الرئيسية (عربي)](https://tbib.clicvia.com/ar/) : طلب طبيب في المنزل.
 - [Conditions](https://tbib.clicvia.com/conditions/) : conditions d'utilisation.
 - [Confidentialité](https://tbib.clicvia.com/confidentialite/) : données personnelles.
+
+## Questions fréquentes (réponses du site, mises à jour seules)
+- **Combien coûte la visite ?** Le médecin annonce son prix avant de venir, par WhatsApp : vous décidez avant la visite.
+- **En combien de temps ?** Un médecin vous appelle dans les 15 minutes pour confirmer et vous dire à quelle heure il passe.
+- **Le soir et le week-end ?** Selon les médecins disponibles dans votre quartier : il vous le dit en confirmant. En cas d'urgence, la nuit comme le jour : 190 (SAMU).
+- **Et les médicaments ?** Le médecin vous laisse l'ordonnance et vous indique la pharmacie de garde la plus proche.
+- **Quelles villes ?** Pour commencer : Tunis, Ariana, Ben Arous et Manouba.
+
+## أسئلة متكررة
+- **كم ثمن الزيارة؟** يعلن الطبيب عن سعره قبل المجيء عبر واتساب: تقرر قبل الزيارة.
+- **بعد كم من الوقت؟** طبيب يتصل بك في غضون 15 دقيقة للتأكيد ويقول لك متى يأتي.
+- **في المساء وعطلة نهاية الأسبوع؟** حسب الأطباء المتوفرين في حيك: يخبرك عند التأكيد. في حالة طارئة، ليلا أو نهارا: 190 (SAMU).
+- **والأدوية؟** يترك لك الطبيب الوصفة ويدلك على أقرب صيدلية مناوبة.
+- **أي المدن؟** في البداية: تونس، أريانة، بن عروس ومنوبة.
