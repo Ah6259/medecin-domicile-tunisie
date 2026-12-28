@@ -7,7 +7,7 @@ window.SERVICE_TEXTES = {
     bOk: "✓ Demander un médecin à domicile",
     touche: "Touchez la carte à l'endroit de la visite.",
     merci: function (n) { return "Merci, " + n + " ! Votre demande est prête dans WhatsApp : appuyez sur « Envoyer ». Un médecin vous appelle dans les 15 minutes pour confirmer sa visite."; },
-    eEtapes: ["WhatsApp s'ouvre tout seul dans quelques secondes, avec le message déjà écrit.", "Appuyez sur la flèche verte « Envoyer », en bas à droite.", "Un médecin vous appelle dans les 15 minutes pour confirmer sa visite."]
+    eEtapes: ["WhatsApp s'ouvre tout seul dans quelques secondes, avec le message déjà écrit.", "Appuyez sur la flèche verte « Envoyer », en bas à droite.", "Un médecin vous appelle dans les 15 minutes pour confirmer sa visite. Si personne n'est disponible, nous vous prévenons sur WhatsApp."]
   },
   ar: {
     titre: "طلب طبيب في المنزل",
@@ -15,6 +15,6 @@ window.SERVICE_TEXTES = {
     bOk: "✓ اطلب طبيبا في المنزل",
     touche: "اضغط على الخريطة في مكان الزيارة.",
     merci: function (n) { return "شكرا " + n + "! طلبك جاهز في واتساب: اضغط «إرسال». طبيب يتصل بك في غضون 15 دقيقة لتأكيد زيارته."; },
-    eEtapes: ["واتساب يفتح وحده بعد ثوان، والرسالة مكتوبة مسبقا.", "اضغط على السهم الأخضر «إرسال» أسفل الشاشة.", "طبيب يتصل بك في غضون 15 دقيقة لتأكيد زيارته."]
+    eEtapes: ["واتساب يفتح وحده بعد ثوان، والرسالة مكتوبة مسبقا.", "اضغط على السهم الأخضر «إرسال» أسفل الشاشة.", "طبيب يتصل بك في غضون 15 دقيقة لتأكيد زيارته. إذا لم يكن أحد متاحا، نعلمك على واتساب."]
   }
 };
