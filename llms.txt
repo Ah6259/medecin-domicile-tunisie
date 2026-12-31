@@ -1,6 +1,6 @@
 # Tbib — médecin à domicile (Tunis)
 
-> Un médecin généraliste vient vous examiner chez vous, sans attendre au cabinet, et vous indique la pharmacie de garde la plus proche. Demande en 3 étapes (nom et téléphone, motif et moment, adresse) ; un médecin proche vous rappelle pour confirmer sa visite. Pour commencer : Tunis, Ariana, Ben Arous, Manouba. Urgence vitale : 190 (SAMU).
+> Vous indiquez où vous êtes (GPS ou quartier) et vous voyez, sur une carte, les médecins généralistes les plus proches avec leur téléphone ; vous appelez vous-même pour demander une visite à domicile et le prix. Pour commencer : Tunis, Ariana, Ben Arous, Manouba. Urgence vitale : 190 (SAMU).
 
 Site publié par Clicvia (https://clicvia.com/). Adresse : https://tbib.clicvia.com/ . Langues : français, arabe (https://tbib.clicvia.com/ar/).
 
@@ -11,15 +11,17 @@ Site publié par Clicvia (https://clicvia.com/). Adresse : https://tbib.clicvia.
 - [Confidentialité](https://tbib.clicvia.com/confidentialite/) : données personnelles.
 
 ## Questions fréquentes (réponses du site, mises à jour seules)
-- **Combien coûte la visite ?** Le médecin annonce son prix avant de venir, par WhatsApp : vous décidez avant la visite.
-- **En combien de temps ?** Un médecin vous appelle dans les 15 minutes pour confirmer et vous dire à quelle heure il passe.
-- **Le soir et le week-end ?** Selon les médecins disponibles dans votre quartier : il vous le dit en confirmant. En cas d'urgence, la nuit comme le jour : 190 (SAMU).
-- **Et les médicaments ?** Le médecin vous laisse l'ordonnance et vous indique la pharmacie de garde la plus proche.
+- **Combien coûte la visite ?** Le médecin vous dit son prix au téléphone : vous décidez avant la visite.
+- **En combien de temps ?** Vous appelez vous-même : le médecin vous dit s'il se déplace et à quelle heure. S'il ne répond pas, essayez le suivant.
+- **Le soir et le week-end ?** Selon les médecins disponibles dans votre quartier : demandez-le au téléphone. En cas d'urgence, la nuit comme le jour : 190 (SAMU).
+- **Et les médicaments ?** Le médecin vous laisse l'ordonnance ; demandez-lui la pharmacie de garde la plus proche.
+- **Avez-vous vérifié ces médecins ?** Seulement ceux qui portent la marque « Vérifié ». Pour les autres, le numéro est public : demandez le nom et la carte professionnelle à l'arrivée.
 - **Quelles villes ?** Pour commencer : Tunis, Ariana, Ben Arous et Manouba.
 
 ## أسئلة متكررة
-- **كم ثمن الزيارة؟** يعلن الطبيب عن سعره قبل المجيء عبر واتساب: تقرر قبل الزيارة.
-- **بعد كم من الوقت؟** طبيب يتصل بك في غضون 15 دقيقة للتأكيد ويقول لك متى يأتي.
-- **في المساء وعطلة نهاية الأسبوع؟** حسب الأطباء المتوفرين في حيك: يخبرك عند التأكيد. في حالة طارئة، ليلا أو نهارا: 190 (SAMU).
-- **والأدوية؟** يترك لك الطبيب الوصفة ويدلك على أقرب صيدلية مناوبة.
+- **كم ثمن الزيارة؟** يخبرك الطبيب بسعره عبر الهاتف: تقرر قبل الزيارة.
+- **بعد كم من الوقت؟** تتصل بنفسك: يخبرك الطبيب إن كان يتنقل ومتى يأتي. إذا لم يجب، جرّب التالي.
+- **في المساء وعطلة نهاية الأسبوع؟** حسب الأطباء المتوفرين في حيك: اسأله عبر الهاتف. في حالة طارئة، ليلا أو نهارا: 190 (SAMU).
+- **والأدوية؟** يترك لك الطبيب الوصفة؛ اسأله عن أقرب صيدلية مناوبة.
+- **هل تحققتم من هؤلاء الأطباء؟** فقط من يحمل علامة «تم التحقق». أما الباقون فأرقامهم منشورة للعموم: اطلب الاسم والبطاقة المهنية عند الوصول.
 - **أي المدن؟** في البداية: تونس، أريانة، بن عروس ومنوبة.

@@ -27,11 +27,13 @@
 <meta name="theme-color" content="#0B72B5">
 <link rel="icon" href="../assets/icone.svg?v=m1" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/clicvia-ds/clicvia-ds.css?v=20261221a">
-<link rel="stylesheet" href="../assets/style.css?v=fea2dbd8"><script defer src="../assets/clicvia-ds/theme.js?v=20261221a"></script>
-<script defer src="../assets/reglages.js?v=20261226a"></script>
+<link rel="stylesheet" href="../assets/style.css?v=fc6ddae2"><script defer src="../assets/clicvia-ds/theme.js?v=20261221a"></script>
+<script defer src="../assets/reglages.js?v=20261231a"></script>
 <script defer src="../assets/quartiers.js?v=20261221a"></script>
 <script defer src="../assets/service.js?v=20261228a"></script>
-<script defer src="../assets/formulaire.js?v=fea2dbd8"></script>
+<script defer src="../assets/relation.js?v=fc6ddae2"></script>
+<script defer src="../assets/proches-client.js?v=fc6ddae2"></script>
+<script defer src="../assets/formulaire.js?v=fc6ddae2"></script>
 <script defer src="../assets/un-seul-bouton.js?v=1"></script>
 <script defer src="../assets/avis.js?v=1"></script>
 <script defer src="../assets/partage.js?v=1"></script>
@@ -48,37 +50,37 @@
 <main>
   <section class="haut">
     <h1>طبيب في المنزل<br>زيارة سريعة عندك</h1>
-    <p>طبيب عام يأتي إليك، دون انتظار في العيادة.</p>
-    <a class="ds-btn ds-btn--large" href="#demande">اطلب طبيبا في المنزل</a>
+    <p>ابحث عن طبيب عام قريب واتصل به.</p>
+    <a class="ds-btn ds-btn--large" href="#demande">ابحث عن طبيب</a>
     <p class="urgence">حالة طارئة (إغماء، ألم في الصدر، صعوبة في التنفس): اتصل بالرقم <a href="tel:190">190</a> (SAMU).</p>
   </section>
 
   <section aria-labelledby="t-comment">
     <h2 id="t-comment">كيف تعمل الخدمة؟</h2>
     <ol class="etapes">
-      <li>ترسل طلبك: السبب، الحي، الوقت.</li>
-      <li>طبيب قريب يؤكد الوقت والسعر عبر واتساب.</li>
-      <li>يفحصك في منزلك ويترك لك الوصفة.</li>
-      <li>يدلك على أقرب صيدلية مناوبة.</li>
+      <li>تحدد مكانك: الموقع (GPS) أو الحي.</li>
+      <li>ترى أقرب الأطباء العامين على الخريطة.</li>
+      <li>تتصل بنفسك بمن تختار.</li>
+      <li>تتفقان على الزيارة والسعر.</li>
     </ol>
   </section>
 
   <section aria-labelledby="t-demande">
-    <h2 id="t-demande">طلبك</h2>
+    <h2 id="t-demande">ابحث عن طبيب عام قريب منك</h2>
     <form id="demande" class="ds-carte f99" data-base="../" novalidate>
       <div class="avance" aria-live="polite">
-        <button class="ds-btn ds-btn--large btn-avance" type="submit" id="envoyer" aria-disabled="true" aria-describedby="avance-etat"><span class="envoyer-txt">املأ الخطوات لأخذ موعد</span></button>
+        <button class="ds-btn ds-btn--large btn-avance" type="submit" id="envoyer" aria-disabled="true" aria-describedby="avance-etat"><span class="envoyer-txt">حدد مكانك</span></button>
         <p class="avance-etat" id="avance-etat"></p>
       </div>
 
-      <fieldset class="etape" id="e1"><legend><span class="num">1</span> اسمك وهاتفك</legend>
+      <fieldset class="etape" id="e1" hidden><legend><span class="num">1</span> اسمك وهاتفك</legend>
         <div class="deux">
           <div class="ds-champ"><label for="nom">الاسم</label><input class="ds-entree" id="nom" autocomplete="name"></div>
           <div class="ds-champ"><label for="tel">الهاتف</label><input class="ds-entree" id="tel" dir="ltr" inputmode="tel" autocomplete="tel" placeholder="8 أرقام"></div>
         </div>
       </fieldset>
 
-      <fieldset class="etape" id="e2"><legend><span class="num">2</span> السبب والوقت</legend>
+      <fieldset class="etape" id="e2" hidden><legend><span class="num">2</span> السبب والوقت</legend>
         <div class="ds-champ"><label for="motif">سبب الزيارة</label><select class="ds-entree" id="motif" name="motif" data-requis data-libelle="السبب"><option value="">— اختر —</option><option value="fievre">حمى، زكام، سعال</option><option value="douleur">ألم (البطن، الظهر، الرأس)</option><option value="age">شخص مسن أو طريح الفراش</option><option value="enfant">طفل مريض</option><option value="suivi">مراقبة الضغط أو السكري</option><option value="ordo">تجديد وصفة طبية</option><option value="certif">شهادة طبية</option><option value="autre">سبب آخر</option></select></div>
         <div class="ligne-choix" data-requis data-libelle="لمن"><span class="etiq">لمن</span><div class="choix"><label for="q1"><input type="radio" id="q1" name="qui" value="adulte"><span>بالغ</span></label><label for="q2"><input type="radio" id="q2" name="qui" value="enfant"><span>طفل</span></label><label for="q3"><input type="radio" id="q3" name="qui" value="age"><span>مسن</span></label></div></div>
         <div class="deux">
@@ -88,7 +90,7 @@
         <div class="ds-champ"><label for="precis">ببضع كلمات (اختياري)</label><input class="ds-entree" id="precis" data-libelle="تفاصيل" maxlength="200" placeholder="منذ متى، الحرارة…"></div>
       </fieldset>
 
-      <fieldset class="etape" id="e3"><legend><span class="num">3</span> أين تكون الزيارة؟</legend>
+      <fieldset class="etape" id="e3"><legend><span class="num">1</span> أين أنت؟</legend>
         <div class="deux-choix" id="deux-choix">
           <button type="button" class="choix-carte choix-plan" id="c-carte" aria-pressed="false">
             <span class="plan"><img src="../assets/carte-bouton.webp?v=2" alt="" width="640" height="400" loading="lazy">
@@ -129,10 +131,10 @@
       </fieldset>
 
       <div class="avance-bas">
-        <button class="ds-btn ds-btn--large btn-avance" type="submit" id="envoyer-bas" aria-disabled="true" aria-describedby="avance-etat"><span class="envoyer-txt">املأ الخطوات لأخذ موعد</span></button>
+        <button class="ds-btn ds-btn--large btn-avance" type="submit" id="envoyer-bas" aria-disabled="true" aria-describedby="avance-etat"><span class="envoyer-txt">حدد مكانك</span></button>
       </div>
       <p id="demande-msg" role="status"></p>
-      <p class="prudence">الموقع لا يحفظ شيئا: طلبك يرسل مباشرة عبر واتساب. يعلن الطبيب عن سعر الزيارة قبل المجيء. حالة طارئة: 190.</p>
+      <p class="prudence">موقعك يبقى في هاتفك: لا نسجله. يخبرك الطبيب بالسعر عبر الهاتف. حالة طارئة: 190.</p>
     </form>
   </section>
 
@@ -154,10 +156,11 @@
   </section>
   <section class="faq" aria-labelledby="t-faq">
     <h2 id="t-faq">أسئلة متكررة</h2>
-    <details><summary>كم ثمن الزيارة؟</summary><p>يعلن الطبيب عن سعره قبل المجيء عبر واتساب: تقرر قبل الزيارة.</p></details>
-    <details><summary>بعد كم من الوقت؟</summary><p>طبيب يتصل بك في غضون 15 دقيقة للتأكيد ويقول لك متى يأتي.</p></details>
-    <details><summary>في المساء وعطلة نهاية الأسبوع؟</summary><p>حسب الأطباء المتوفرين في حيك: يخبرك عند التأكيد. في حالة طارئة، ليلا أو نهارا: 190 (SAMU).</p></details>
-    <details><summary>والأدوية؟</summary><p>يترك لك الطبيب الوصفة ويدلك على أقرب صيدلية مناوبة.</p></details>
+    <details><summary>كم ثمن الزيارة؟</summary><p>يخبرك الطبيب بسعره عبر الهاتف: تقرر قبل الزيارة.</p></details>
+    <details><summary>بعد كم من الوقت؟</summary><p>تتصل بنفسك: يخبرك الطبيب إن كان يتنقل ومتى يأتي. إذا لم يجب، جرّب التالي.</p></details>
+    <details><summary>في المساء وعطلة نهاية الأسبوع؟</summary><p>حسب الأطباء المتوفرين في حيك: اسأله عبر الهاتف. في حالة طارئة، ليلا أو نهارا: 190 (SAMU).</p></details>
+    <details><summary>والأدوية؟</summary><p>يترك لك الطبيب الوصفة؛ اسأله عن أقرب صيدلية مناوبة.</p></details>
+    <details><summary>هل تحققتم من هؤلاء الأطباء؟</summary><p>فقط من يحمل علامة «تم التحقق». أما الباقون فأرقامهم منشورة للعموم: اطلب الاسم والبطاقة المهنية عند الوصول.</p></details>
     <details><summary>أي المدن؟</summary><p>في البداية: تونس، أريانة، بن عروس ومنوبة.</p></details>
   </section>
 </main>
