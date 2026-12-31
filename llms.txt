@@ -1,6 +1,6 @@
 # Tbib — médecin à domicile (Tunis)
 
-> Vous indiquez où vous êtes (GPS ou quartier) et vous voyez, sur une carte, les médecins généralistes les plus proches avec leur téléphone ; vous appelez vous-même pour demander une visite à domicile et le prix. Pour commencer : Tunis, Ariana, Ben Arous, Manouba. Urgence vitale : 190 (SAMU).
+> Vous indiquez où vous êtes (GPS ou quartier) et vous voyez, sur une carte, les médecins généralistes les plus proches avec leur téléphone ; vous appelez vous-même pour demander une visite à domicile et le prix. Toute la Tunisie (24 gouvernorats) ; certaines régions n'ont pas encore de professionnel. Urgence vitale : 190 (SAMU).
 
 Site publié par Clicvia (https://clicvia.com/). Adresse : https://tbib.clicvia.com/ . Langues : français, arabe (https://tbib.clicvia.com/ar/).
 
@@ -16,7 +16,7 @@ Site publié par Clicvia (https://clicvia.com/). Adresse : https://tbib.clicvia.
 - **Le soir et le week-end ?** Selon les médecins disponibles dans votre quartier : demandez-le au téléphone. En cas d'urgence, la nuit comme le jour : 190 (SAMU).
 - **Et les médicaments ?** Le médecin vous laisse l'ordonnance ; demandez-lui la pharmacie de garde la plus proche.
 - **Avez-vous vérifié ces médecins ?** Seulement ceux qui portent la marque « Vérifié ». Pour les autres, le numéro est public : demandez le nom et la carte professionnelle à l'arrivée.
-- **Quelles villes ?** Pour commencer : Tunis, Ariana, Ben Arous et Manouba.
+- **Quelles villes ?** Toute la Tunisie : choisissez parmi les 24 gouvernorats. Certaines régions n'ont pas encore de médecin ; la liste grandit chaque semaine.
 
 ## أسئلة متكررة
 - **كم ثمن الزيارة؟** يخبرك الطبيب بسعره عبر الهاتف: تقرر قبل الزيارة.
@@ -24,4 +24,4 @@ Site publié par Clicvia (https://clicvia.com/). Adresse : https://tbib.clicvia.
 - **في المساء وعطلة نهاية الأسبوع؟** حسب الأطباء المتوفرين في حيك: اسأله عبر الهاتف. في حالة طارئة، ليلا أو نهارا: 190 (SAMU).
 - **والأدوية؟** يترك لك الطبيب الوصفة؛ اسأله عن أقرب صيدلية مناوبة.
 - **هل تحققتم من هؤلاء الأطباء؟** فقط من يحمل علامة «تم التحقق». أما الباقون فأرقامهم منشورة للعموم: اطلب الاسم والبطاقة المهنية عند الوصول.
-- **أي المدن؟** في البداية: تونس، أريانة، بن عروس ومنوبة.
+- **أي المدن؟** كامل تونس: اختر من بين 24 ولاية. بعض الجهات ليس فيها طبيب بعد؛ القائمة تكبر كل أسبوع.
